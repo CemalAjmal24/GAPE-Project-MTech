@@ -1,0 +1,35 @@
+
+Query word: player
+performance: 0.4921
+captures: 0.4441
+analysis: 0.4321
+using: 0.4284
+identifies: 0.3971
+
+Query word: training
+heartrate: 0.4476
+video: 0.4352
+to: 0.4231
+multiple: 0.4182
+patterns: 0.4178
+
+Query word: video
+triggers: 0.7577
+gps: 0.5678
+tactical: 0.5010
+training: 0.4352
+use: 0.4326
+
+Query word: injury
+tracks: 0.5982
+pressing: 0.5471
+tactical: 0.5368
+count: 0.5362
+analyst: 0.4633
+
+Query word: tactical
+injury: 0.5368
+video: 0.5010
+setpiece: 0.4855
+coaches: 0.4598
+tackles: 0.3848

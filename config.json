@@ -1,0 +1,6 @@
+{
+  "epochs": 200,
+  "learning_rates": [0.001, 0.01, 0.05],
+  "embedding_dim": 10,
+  "window_size": 4
+}
